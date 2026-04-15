@@ -1,0 +1,54 @@
+📄 RAG Document Question Answering App
+
+This project is a Retrieval-Augmented Generation (RAG) based Question Answering system built using Streamlit, LangChain, FAISS, and Hugging Face models. It allows users to upload PDF documents and ask questions based on their content.
+
+🚀 Features
+📂 Upload multiple PDF files
+🔍 Automatic text chunking and embedding
+📊 Semantic search using FAISS vector database
+🤖 Question answering using LLM (GPT-2)
+🧠 Retrieves top relevant document chunks
+🎯 Displays clean and structured answers
+🛠️ Tech Stack
+
+
+Frontend: Streamlit
+Backend: Python
+LLM: Hugging Face (GPT-2)
+Embeddings: sentence-transformers (MiniLM)
+Vector DB: FAISS
+Framework: LangChain
+
+
+⚙️ How It Works
+Upload PDF documents
+Documents are split into smaller chunks
+Each chunk is converted into embeddings
+FAISS stores embeddings for fast retrieval
+User asks a question
+Relevant chunks are retrieved
+LLM generates answer based on context
+
+▶️ Installation
+pip install streamlit langchain langchain-community transformers faiss-cpu sentence-transformers
+
+
+▶️ Run the App
+streamlit run app.py
+
+
+📌 Example
+Upload a PDF (e.g., research paper)
+Ask: "What is the main objective of the paper?"
+App returns a context-based answer
+
+📷 Output
+✅ Generated Answer
+✅ Top Retrieved Chunks from document
+
+
+📈 Future Improvements
+Use better LLM (like Mistral / LLaMA)
+Add chat history
+Improve UI design
+Deploy on cloud
